@@ -1,0 +1,219 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador",
+      "email": "admin@lugares.com",
+      "admin": true
+    },
+    {
+      "id": 2,
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuário Teste",
+      "email": "user@lugares.com",
+      "admin": false
+    }
+  ],
+  "lugares": [
+    {
+      "id": 1,
+      "nome": "Praça da Liberdade",
+      "descricao": "O coração cultural de Belo Horizonte, cercado por palácios e museus.",
+      "detalhes": "Inaugurada no fim do século XIX, a Praça da Liberdade foi projetada no estilo das grandes praças europeias e hoje integra o Circuito Cultural da Praça da Liberdade. Ao redor ficam o Palácio da Liberdade, o Museu Mineiro, o Memorial Minas Gerais Vale e o Centro de Arte Popular, além de jardins, fontes e esculturas. É um dos pontos de encontro mais tradicionais da cidade e palco de eventos, feiras e manifestações culturais.",
+      "imagem": "assets/img/praca-liberdade-1.jpg",
+      "galeria": [
+        "assets/img/praca-liberdade-2.jpg",
+        "assets/img/praca-liberdade-3.jpg",
+        "assets/img/praca-liberdade-4.jpg"
+      ],
+      "categoria": "Patrimônio cultural",
+      "cidade": "Belo Horizonte",
+      "latitude": -19.9320667,
+      "longitude": -43.9380639,
+      "melhorEpoca": "O ano todo, especialmente de maio a setembro",
+      "destaque": true
+    },
+    {
+      "id": 2,
+      "nome": "Lagoa da Pampulha",
+      "descricao": "Cartão-postal de BH, com orla para caminhadas, pedaladas e pôr do sol.",
+      "detalhes": "A Lagoa da Pampulha é o cenário do Conjunto Moderno da Pampulha, reconhecido como Patrimônio Mundial da UNESCO. A orla reúne a Igreja de São Francisco de Assis, o Museu de Arte da Pampulha, a Casa Kubitschek e o Mineirão, além de ciclovias, quiosques e áreas de lazer. É ideal para caminhar, andar de bicicleta, praticar esportes e apreciar o pôr do sol sobre a água.",
+      "imagem": "assets/img/lagoa-pampulha-1.jpg",
+      "galeria": [
+        "assets/img/lagoa-pampulha-2.jpg",
+        "assets/img/lagoa-pampulha-3.jpg",
+        "assets/img/lagoa-pampulha-4.jpg"
+      ],
+      "categoria": "Cartão-postal",
+      "cidade": "Belo Horizonte",
+      "latitude": -19.85111,
+      "longitude": -43.97944,
+      "melhorEpoca": "Maio a setembro, na época seca",
+      "destaque": true
+    },
+    {
+      "id": 3,
+      "nome": "Igreja de São Francisco de Assis",
+      "descricao": "A icônica Igrejinha da Pampulha, obra-prima de Oscar Niemeyer.",
+      "detalhes": "Projetada por Oscar Niemeyer com jardins de Burle Marx, painéis de Portinari e esculturas de Alfredo Ceschiatti, a Igrejinha da Pampulha foi inaugurada em 1943 e é um marco da arquitetura modernista brasileira. Suas curvas azuis, o interior revestido de azulejos e a integração com a lagoa fazem dela um dos cartões-postais mais fotografados de Belo Horizonte. O conjunto foi declarado Patrimônio Mundial pela UNESCO em 2016.",
+      "imagem": "assets/img/igreja-pampulha-1.jpg",
+      "galeria": [
+        "assets/img/igreja-pampulha-2.jpg",
+        "assets/img/igreja-pampulha-3.jpg",
+        "assets/img/igreja-pampulha-4.jpg"
+      ],
+      "categoria": "Arquitetura modernista",
+      "cidade": "Belo Horizonte",
+      "latitude": -19.8583639,
+      "longitude": -43.978975,
+      "melhorEpoca": "O ano todo; à tarde a luz valoriza os painéis",
+      "destaque": true
+    },
+    {
+      "id": 4,
+      "nome": "Mercado Central",
+      "descricao": "Sabores, artesanato e a alma mineira em um só lugar.",
+      "detalhes": "Fundado em 1929, o Mercado Central de Belo Horizonte reúne centenas de lojas e bancas com queijos, doces, temperos, carnes, artesanato, utensílios e comidas típicas. É o lugar perfeito para provar um pastel de angu, comprar goiabada cascão e levar lembranças de Minas. O prédio histórico, com sua fachada vermelha, é patrimônio cultural e um dos passeios mais queridos da cidade.",
+      "imagem": "assets/img/mercado-central-1.jpg",
+      "galeria": [
+        "assets/img/mercado-central-2.jpg",
+        "assets/img/mercado-central-3.jpg",
+        "assets/img/mercado-central-4.jpg"
+      ],
+      "categoria": "Gastronomia e cultura",
+      "cidade": "Belo Horizonte",
+      "latitude": -19.9255,
+      "longitude": -43.9435,
+      "melhorEpoca": "O ano todo, de preferência pela manhã",
+      "destaque": true
+    },
+    {
+      "id": 5,
+      "nome": "Mineirão",
+      "descricao": "O gigante da Pampulha, palco de grandes jogos e shows.",
+      "detalhes": "Inaugurado em 1965, o Estádio Governador Magalhães Pinto, conhecido como Mineirão, é um dos maiores e mais importantes estádios do Brasil. Reformado para a Copa do Mundo de 2014, recebe jogos de Cruzeiro e Atlético, clássicos, finais e grandes shows. A visita guiada passa pelos vestiários, tribunas, gramado e museu, contando a história do futebol mineiro.",
+      "imagem": "assets/img/mineirao-1.jpg",
+      "galeria": [
+        "assets/img/mineirao-2.jpg",
+        "assets/img/mineirao-3.jpg",
+        "assets/img/mineirao-4.jpg"
+      ],
+      "categoria": "Esporte",
+      "cidade": "Belo Horizonte",
+      "latitude": -19.86583,
+      "longitude": -43.97083,
+      "melhorEpoca": "Durante a temporada de jogos e eventos",
+      "destaque": false
+    },
+    {
+      "id": 6,
+      "nome": "Parque Municipal",
+      "descricao": "Um refúgio verde no centro de BH, com lago, coreto e muita sombra.",
+      "detalhes": "O Parque Municipal Américo Renné Giannetti foi inaugurado em 1897 e é o parque mais antigo de Belo Horizonte. Em meio à Avenida Afonso Pena, oferece lago com pedalinhos, coreto, playground, quadras e áreas para piquenique. É um oásis urbano para caminhar, descansar e observar aves, além de receber eventos culturais e feiras.",
+      "imagem": "assets/img/parque-municipal-1.jpg",
+      "galeria": [
+        "assets/img/parque-municipal-2.jpg",
+        "assets/img/parque-municipal-3.jpg",
+        "assets/img/parque-municipal-4.jpg"
+      ],
+      "categoria": "Natureza urbana",
+      "cidade": "Belo Horizonte",
+      "latitude": -19.9236,
+      "longitude": -43.9375,
+      "melhorEpoca": "O ano todo, especialmente de manhã",
+      "destaque": false
+    },
+    {
+      "id": 7,
+      "nome": "Instituto Inhotim",
+      "descricao": "Arte contemporânea e jardins exuberantes em Brumadinho.",
+      "detalhes": "O Instituto Inhotim é um dos maiores museus a céu aberto do mundo, com galerias de arte contemporânea espalhadas por jardins botânicos projetados por Burle Marx e outros paisagistas. A coleção reúne obras de artistas brasileiros e internacionais, além de milhares de espécies de plantas. O passeio pode levar um dia inteiro e inclui trilhas, lagos, restaurantes e lojas.",
+      "imagem": "assets/img/inhotim-1.jpg",
+      "galeria": [
+        "assets/img/inhotim-2.jpg",
+        "assets/img/inhotim-3.jpg",
+        "assets/img/inhotim-4.jpg"
+      ],
+      "categoria": "Arte e natureza",
+      "cidade": "Brumadinho",
+      "latitude": -20.1244,
+      "longitude": -44.1986,
+      "melhorEpoca": "Março a outubro, evitando dias de chuva forte",
+      "destaque": true
+    },
+    {
+      "id": 8,
+      "nome": "Ouro Preto",
+      "descricao": "A primeira cidade histórica do Brasil, com ladeiras e igrejas barrocas.",
+      "detalhes": "Ouro Preto foi o centro da corrida do ouro no século XVIII e preserva um dos mais importantes conjuntos arquitetônicos barrocos do país. Suas ladeiras de pedra, casarões coloridos, igrejas e museus contam a história da Inconfidência Mineira. A cidade é Patrimônio Mundial da UNESCO e recebe visitantes o ano todo, com destaque para a Semana Santa e o Festival de Inverno.",
+      "imagem": "assets/img/ouro-preto-1.jpg",
+      "galeria": [
+        "assets/img/ouro-preto-2.jpg",
+        "assets/img/ouro-preto-3.jpg",
+        "assets/img/ouro-preto-4.jpg"
+      ],
+      "categoria": "Cidade histórica",
+      "cidade": "Ouro Preto",
+      "latitude": -20.3856,
+      "longitude": -43.5035,
+      "melhorEpoca": "Abril a outubro, na época seca",
+      "destaque": true
+    },
+    {
+      "id": 9,
+      "nome": "Tiradentes",
+      "descricao": "Charme colonial, igrejas e gastronomia nas ruas de pedra.",
+      "detalhes": "Tiradentes é uma pequena cidade colonial cercada pela Serra de São José, com ruas de pedra, casarões preservados e a imponente Igreja Matriz de Santo Antônio. É famosa pela gastronomia, pelo artesanato e pela Mostra de Cinema, além de ser base para passeios de trem e trilhas. O clima tranquilo e o pôr do sol no alto da Serra são imperdíveis.",
+      "imagem": "assets/img/tiradentes-1.jpg",
+      "galeria": [
+        "assets/img/tiradentes-2.jpg",
+        "assets/img/tiradentes-3.jpg",
+        "assets/img/tiradentes-4.jpg"
+      ],
+      "categoria": "Cidade histórica",
+      "cidade": "Tiradentes",
+      "latitude": -21.1103,
+      "longitude": -44.1781,
+      "melhorEpoca": "Maio a setembro; agosto tem a Mostra de Cinema",
+      "destaque": false
+    },
+    {
+      "id": 10,
+      "nome": "Serra do Cipó",
+      "descricao": "Cachoeiras, cânions e campos rupestres a poucos quilômetros de BH.",
+      "detalhes": "A Serra do Cipó abriga o Parque Nacional da Serra do Cipó, com paisagens de campos rupestres, cânions, rios e cachoeiras de águas cristalinas. É um destino muito procurado para trilhas, banho de cachoeira, camping e observação de aves. Entre os passeios mais conhecidos estão a Cachoeira Grande, a Cachoeira da Farofa e o Cânion das Bandeirinhas.",
+      "imagem": "assets/img/serra-do-cipo-1.jpg",
+      "galeria": [
+        "assets/img/serra-do-cipo-2.jpg",
+        "assets/img/serra-do-cipo-3.jpg",
+        "assets/img/serra-do-cipo-4.jpg"
+      ],
+      "categoria": "Ecoturismo",
+      "cidade": "Santana do Riacho",
+      "latitude": -19.3464,
+      "longitude": -43.6419,
+      "melhorEpoca": "Maio a setembro, na época seca",
+      "destaque": false
+    }
+  ],
+  "favoritos": [
+    {
+      "id": 1,
+      "usuarioId": 2,
+      "lugarId": 1
+    },
+    {
+      "id": 2,
+      "usuarioId": 2,
+      "lugarId": 7
+    },
+    {
+      "id": 3,
+      "usuarioId": 1,
+      "lugarId": 8
+    }
+  ]
+}

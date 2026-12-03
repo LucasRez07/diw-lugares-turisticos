@@ -1,0 +1,20 @@
+{
+  "name": "diw-lugares-turisticos",
+  "version": "1.0.0",
+  "description": "Guia de lugares turísticos de Belo Horizonte e Minas Gerais com JSON Server",
+  "main": "public/index.html",
+  "scripts": {
+    "start": "json-server --watch db/db.json --static ./public --port 3000"
+  },
+  "keywords": [
+    "diw",
+    "turismo",
+    "bootstrap",
+    "json-server"
+  ],
+  "author": "Lucas Rezende Silva",
+  "license": "MIT",
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}
