@@ -215,5 +215,18 @@
       "usuarioId": 1,
       "lugarId": 8
     }
+  ],
+  "autor": [
+    {
+      "id": 1,
+      "nome": "Lucas Rezende Silva",
+      "curso": "Ciência da Computação — PUC Minas",
+      "turma": "T2",
+      "minibio": "Sou estudante de Ciência da Computação na PUC Minas e tenho interesse por desenvolvimento web, interfaces e tecnologia. Este projeto reúne alguns dos lugares que mais representam Belo Horizonte e Minas Gerais. Gosto de transformar ideias em experiências digitais simples, acessíveis e bem organizadas.",
+      "foto": "assets/img/autor.jpg",
+      "github": "https://github.com/LucasRez07",
+      "linkedin": "",
+      "instagram": ""
+    }
   ]
 }
