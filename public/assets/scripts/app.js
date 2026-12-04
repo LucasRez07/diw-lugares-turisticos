@@ -25,9 +25,8 @@ const estadoHome = {
 const AUTOR_FALLBACK = {
   nome: "Lucas Rezende Silva",
   curso: "Ciência da Computação — PUC Minas",
-  turma: "T2",
   minibio:
-    "Sou estudante de Ciência da Computação na PUC Minas e tenho interesse por desenvolvimento web, interfaces e tecnologia. Este projeto reúne alguns dos lugares que mais representam Belo Horizonte e Minas Gerais.",
+    "Sou estudante de Ciência da Computação na PUC Minas e tenho interesse por lógica de programação, algoritmos, estruturas de dados e desenvolvimento de software. Gosto de criar programas que resolvem problemas e exigem raciocínio lógico. Este projeto reúne alguns dos lugares que mais representam Belo Horizonte e Minas Gerais.",
   foto: "assets/img/autor.jpg",
   github: "https://github.com/LucasRez07",
   linkedin: "",
@@ -337,7 +336,6 @@ function renderAutor(autor) {
           <div class="col-12 col-md-9">
             <h3 class="h5 mb-1">${esc(dados.nome)}</h3>
             <p class="text-verde fw-semibold mb-1">${esc(dados.curso)}</p>
-            <p class="small text-muted mb-2">Turma ${esc(dados.turma)}</p>
             <p class="mb-3">${esc(dados.minibio)}</p>
             <div class="d-flex flex-wrap gap-2">${redes}</div>
           </div>

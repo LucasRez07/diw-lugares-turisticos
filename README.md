@@ -8,7 +8,6 @@ O projeto utiliza **HTML5, CSS3, JavaScript, Bootstrap 5, Bootstrap Icons e Leaf
 
 - **Lucas Rezende Silva**
 - Ciência da Computação — PUC Minas
-- Turma T2
 - GitHub: [LucasRez07](https://github.com/LucasRez07)
 
 ## Funcionalidades
