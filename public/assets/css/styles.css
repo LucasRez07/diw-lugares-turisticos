@@ -676,3 +676,59 @@ main {
     width: 100%;
   }
 }
+
+/* Área administrativa */
+.tabela-lugares thead th {
+  color: #6c757d;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.tabela-lugares tbody tr[data-id] {
+  cursor: pointer;
+}
+
+.tabela-lugares tbody tr[data-id]:hover {
+  background: var(--verde-claro);
+}
+
+.tabela-lugares tbody tr[data-id]:focus-visible {
+  outline: 3px solid var(--laranja);
+  outline-offset: -3px;
+}
+
+.tabela-lugares tbody tr.table-active {
+  background: #fff3cd;
+}
+
+.tabela-thumb {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 0.45rem;
+  flex-shrink: 0;
+}
+
+#id[readonly] {
+  background: #f8f9fa;
+}
+
+#galeria {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 1199.98px) {
+  .tabela-lugares {
+    min-width: 720px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .tabela-thumb {
+    width: 36px;
+    height: 36px;
+  }
+}

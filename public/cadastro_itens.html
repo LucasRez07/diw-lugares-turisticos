@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Área administrativa para cadastrar, editar e remover lugares turísticos.">
+  <title>Gerenciar lugares | Lugares MG</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-verde sticky-top">
+    <div class="container">
+      <a class="navbar-brand logo" href="index.html">🌄 Lugares<span>MG</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i>Início</a></li>
+          <li class="nav-item d-none" data-menu="favoritos"><a class="nav-link" href="favoritos.html"><i class="bi bi-heart me-1"></i>Favoritos</a></li>
+          <li class="nav-item d-none" data-menu="cadastro"><a class="nav-link" href="cadastro_itens.html"><i class="bi bi-plus-square me-1"></i>Cadastro</a></li>
+          <li class="nav-item d-none" data-menu="login"><a class="nav-link" href="login.html"><i class="bi bi-box-arrow-in-right me-1"></i>Login</a></li>
+          <li class="nav-item d-none" data-menu="logout"><a class="nav-link" href="#" id="btnLogout"><i class="bi bi-box-arrow-right me-1"></i>Logout</a></li>
+          <li class="nav-item d-none" data-menu="usuario"><span class="navbar-text small ms-lg-3" id="nomeUsuario"></span></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4 my-md-5">
+    <div id="mensagemAdmin" class="alert d-none" role="alert"></div>
+
+    <header class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+      <div>
+        <h1 class="h2 mb-1">
+          <i class="bi bi-plus-square text-verde me-2"></i>Gerenciar lugares
+        </h1>
+        <p class="text-muted mb-0">Cadastre, edite ou remova os lugares exibidos no site.</p>
+      </div>
+      <span class="badge text-bg-light border align-self-start">
+        <i class="bi bi-shield-lock me-1 text-verde"></i> Área do administrador
+      </span>
+    </header>
+
+    <div class="row g-4">
+      <div class="col-12 col-xl-5">
+        <section class="card border-0 shadow-sm">
+          <div class="card-header bg-white d-flex justify-content-between align-items-center gap-2">
+            <h2 class="h5 mb-0">Dados do lugar</h2>
+            <span class="badge text-bg-light border" id="modoFormulario">Novo lugar</span>
+          </div>
+          <div class="card-body">
+            <form id="formLugar" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-sm-4">
+                  <label for="id" class="form-label">ID</label>
+                  <input type="text" class="form-control" id="id" placeholder="Automático" readonly>
+                </div>
+                <div class="col-12 col-sm-8">
+                  <label for="nome" class="form-label">Nome *</label>
+                  <input type="text" class="form-control" id="nome" required maxlength="120">
+                </div>
+
+                <div class="col-12">
+                  <label for="descricao" class="form-label">Descrição curta *</label>
+                  <input type="text" class="form-control" id="descricao" required maxlength="220">
+                </div>
+
+                <div class="col-12">
+                  <label for="detalhes" class="form-label">Texto completo *</label>
+                  <textarea class="form-control" id="detalhes" rows="4" required></textarea>
+                </div>
+
+                <div class="col-12">
+                  <label for="imagem" class="form-label">Imagem principal *</label>
+                  <input type="text" class="form-control" id="imagem" placeholder="assets/img/lugar-1.jpg ou https://..." required>
+                </div>
+
+                <div class="col-12 col-sm-6">
+                  <label for="categoria" class="form-label">Categoria *</label>
+                  <input type="text" class="form-control" id="categoria" required maxlength="80">
+                </div>
+
+                <div class="col-12 col-sm-6">
+                  <label for="cidade" class="form-label">Cidade *</label>
+                  <input type="text" class="form-control" id="cidade" required maxlength="80">
+                </div>
+
+                <div class="col-12">
+                  <label for="melhorEpoca" class="form-label">Melhor época *</label>
+                  <input type="text" class="form-control" id="melhorEpoca" required maxlength="160">
+                </div>
+
+                <div class="col-6">
+                  <label for="latitude" class="form-label">Latitude *</label>
+                  <input type="number" class="form-control" id="latitude" step="any" min="-90" max="90" required>
+                </div>
+
+                <div class="col-6">
+                  <label for="longitude" class="form-label">Longitude *</label>
+                  <input type="number" class="form-control" id="longitude" step="any" min="-180" max="180" required>
+                </div>
+
+                <div class="col-12">
+                  <label for="galeria" class="form-label">Galeria *</label>
+                  <textarea class="form-control" id="galeria" rows="4" required
+                    placeholder="assets/img/lugar-2.jpg&#10;assets/img/lugar-3.jpg&#10;assets/img/lugar-4.jpg"></textarea>
+                  <div class="form-text">Informe uma URL por linha. Use pelo menos 3 fotos.</div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" id="destaque">
+                    <label class="form-check-label" for="destaque">Exibir no carrossel de destaques</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2 mt-4">
+                <button type="submit" class="btn btn-verde" id="btnSalvar">
+                  <i class="bi bi-plus-lg me-1"></i> Cadastrar
+                </button>
+                <button type="button" class="btn btn-outline-danger" id="btnExcluir" disabled>
+                  <i class="bi bi-trash3 me-1"></i> Excluir
+                </button>
+                <button type="button" class="btn btn-outline-secondary" id="btnLimpar">
+                  <i class="bi bi-eraser me-1"></i> Limpar
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-12 col-xl-7">
+        <section class="card border-0 shadow-sm">
+          <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <h2 class="h5 mb-0">Lugares cadastrados</h2>
+            <span class="badge text-bg-light border" id="contadorLugares">Carregando...</span>
+          </div>
+          <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0 tabela-lugares">
+              <thead>
+                <tr>
+                  <th scope="col">ID</th>
+                  <th scope="col">Lugar</th>
+                  <th scope="col">Categoria</th>
+                  <th scope="col">Destaque</th>
+                  <th scope="col" class="text-end">Ações</th>
+                </tr>
+              </thead>
+              <tbody id="corpoTabela">
+                <tr>
+                  <td colspan="5" class="text-center py-4 text-muted">
+                    <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+                    Carregando lugares...
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-site text-center py-3">
+    <small>Lugares MG · Trabalho de Desenvolvimento de Interfaces Web · <a href="https://github.com/LucasRez07" target="_blank" rel="noopener">GitHub</a></small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/scripts/login.js"></script>
+  <script src="assets/scripts/cadastro_itens.js"></script>
+</body>
+</html>
